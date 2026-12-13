@@ -1,0 +1,51 @@
+line_id,case_type,expected_invoice_ids,expected_disposition,note
+BL-001,exact_invoice_number,INV-1027,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-002,overpayment,INV-1022,review,Amount is greater than the invoice open balance.
+BL-003,exact_invoice_number,INV-1032,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-004,exact_invoice_number,INV-1020,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-005,exact_invoice_number,INV-1038,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-006,no_matching_invoice,,review,"No open invoice matches this payer, memo, or amount."
+BL-007,partial_payment,INV-1026,review,Amount is less than the invoice open balance.
+BL-008,messy_memo,INV-1012,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-009,no_matching_invoice,,review,"No open invoice matches this payer, memo, or amount."
+BL-010,exact_invoice_number,INV-1015,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-011,exact_invoice_number,INV-1003,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-012,exact_invoice_number,INV-1030,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-013,no_matching_invoice,,review,"No open invoice matches this payer, memo, or amount."
+BL-014,messy_memo,INV-1039,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-015,customer_and_amount,INV-1018,auto_match,No invoice id in the memo; customer and amount identify one open invoice.
+BL-016,partial_payment,INV-1006,review,Amount is less than the invoice open balance.
+BL-017,exact_invoice_number,INV-1008,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-018,multi_invoice,INV-1029|INV-1002,review,One payment covers two invoices; always routed to review.
+BL-019,partial_payment,INV-1046,review,Amount is less than the invoice open balance.
+BL-020,exact_invoice_number,INV-1040,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-021,exact_invoice_number,INV-1043,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-022,messy_memo,INV-1025,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-023,messy_memo,INV-1017,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-024,overpayment,INV-1035,review,Amount is greater than the invoice open balance.
+BL-025,partial_payment,INV-1010,review,Amount is less than the invoice open balance.
+BL-026,customer_and_amount,INV-1013,auto_match,No invoice id in the memo; customer and amount identify one open invoice.
+BL-027,exact_invoice_number,INV-1009,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-028,partial_payment,INV-1014,review,Amount is less than the invoice open balance.
+BL-029,messy_memo,INV-1004,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-030,customer_and_amount,INV-1011,auto_match,No invoice id in the memo; customer and amount identify one open invoice.
+BL-031,exact_invoice_number,INV-1034,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-032,overpayment,INV-1028,review,Amount is greater than the invoice open balance.
+BL-033,customer_and_amount,INV-1045,auto_match,No invoice id in the memo; customer and amount identify one open invoice.
+BL-034,customer_and_amount,INV-1024,auto_match,No invoice id in the memo; customer and amount identify one open invoice.
+BL-035,duplicate_payment,INV-1038,review,Second payment of an invoice already paid by an earlier line.
+BL-036,messy_memo,INV-1041,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-037,multi_invoice,INV-1048|INV-1049,review,One payment covers two invoices; always routed to review.
+BL-038,no_matching_invoice,,review,"No open invoice matches this payer, memo, or amount."
+BL-039,messy_memo,INV-1019,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-040,customer_and_amount,INV-1037,auto_match,No invoice id in the memo; customer and amount identify one open invoice.
+BL-041,messy_memo,INV-1001,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-042,exact_invoice_number,INV-1005,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-043,messy_memo,INV-1042,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-044,no_matching_invoice,,review,"No open invoice matches this payer, memo, or amount."
+BL-045,multi_invoice,INV-1033|INV-1036,review,One payment covers two invoices; always routed to review.
+BL-046,no_matching_invoice,,review,"No open invoice matches this payer, memo, or amount."
+BL-047,messy_memo,INV-1047,auto_match,Invoice id is abbreviated or reformatted; amount equals the open balance.
+BL-048,partial_payment,INV-1007,review,Amount is less than the invoice open balance.
+BL-049,exact_invoice_number,INV-1023,auto_match,Memo contains the invoice id and the amount equals the open balance.
+BL-050,duplicate_payment,INV-1034,review,Second payment of an invoice already paid by an earlier line.

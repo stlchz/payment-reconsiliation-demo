@@ -1,0 +1,50 @@
+invoice_id,customer,invoice_date,amount,open_balance,status
+INV-1001,Westfield Yoga,2026-03-09,403.25,403.25,open
+INV-1002,Harbor Light Books,2026-03-16,653.50,653.50,open
+INV-1003,Northwind Books,2026-03-04,134.75,134.75,open
+INV-1004,Red Barn Hardware,2026-03-02,236.00,236.00,open
+INV-1005,Oakridge Plumbing,2026-03-19,420.00,420.00,open
+INV-1006,Blue Harbor Kayaks,2026-03-08,372.00,372.00,open
+INV-1007,Cedar Lane Dental,2026-03-21,428.50,428.50,open
+INV-1008,Westfield Yoga,2026-03-11,754.75,754.75,open
+INV-1009,Harbor Light Books,2026-03-08,598.75,598.75,open
+INV-1010,Maple Street Florist,2026-03-03,450.50,450.50,open
+INV-1011,Silver Pine Cafe,2026-03-13,959.99,959.99,open
+INV-1012,Lumen Art Studio,2026-03-03,273.50,273.50,open
+INV-1013,Harbor Light Books,2026-03-20,851.75,851.75,open
+INV-1014,Northwind Books,2026-03-08,215.99,215.99,open
+INV-1015,Northwind Bakery,2026-03-11,199.25,199.25,open
+INV-1016,Oakridge Plumbing,2026-03-18,275.50,275.50,open
+INV-1017,Harbor Light Books,2026-03-13,927.00,927.00,open
+INV-1018,Red Barn Hardware,2026-03-16,181.99,181.99,open
+INV-1019,Silver Pine Cafe,2026-03-12,340.99,340.99,open
+INV-1020,Silver Pine Cafe,2026-03-03,72.00,72.00,open
+INV-1021,Silver Pine Cafe,2026-03-07,420.00,420.00,open
+INV-1022,Maple Street Florist,2026-03-06,340.75,340.75,open
+INV-1023,Lumen Art Studio,2026-03-21,614.25,614.25,open
+INV-1024,Oakridge Plumbing,2026-03-18,292.99,292.99,open
+INV-1025,Oakridge Plumbing,2026-03-03,167.75,167.75,open
+INV-1026,Silver Pine Cafe,2026-03-05,945.75,945.75,open
+INV-1027,Pinecone Toys,2026-03-01,643.50,643.50,open
+INV-1028,Blue Harbor Kayaks,2026-03-21,808.50,808.50,open
+INV-1029,Harbor Light Books,2026-03-01,837.99,837.99,open
+INV-1030,Cedar Lane Dental,2026-03-08,420.00,420.00,open
+INV-1031,Red Barn Hardware,2026-03-13,770.50,770.50,open
+INV-1032,Blue Harbor Kayaks,2026-03-05,150.00,150.00,open
+INV-1033,Red Barn Hardware,2026-03-17,779.50,779.50,open
+INV-1034,Northwind Bakery,2026-03-21,150.00,150.00,open
+INV-1035,Cedar Lane Dental,2026-03-04,606.00,606.00,open
+INV-1036,Red Barn Hardware,2026-03-17,820.25,820.25,open
+INV-1037,Pinecone Toys,2026-03-15,430.99,430.99,open
+INV-1038,Northwind Books,2026-03-01,275.50,275.50,open
+INV-1039,Pinecone Toys,2026-03-06,504.50,504.50,open
+INV-1040,Maple Street Florist,2026-03-18,275.50,275.50,open
+INV-1041,Blue Harbor Kayaks,2026-03-20,907.50,907.50,open
+INV-1042,Maple Street Florist,2026-03-15,866.00,866.00,open
+INV-1043,Red Barn Hardware,2026-03-20,278.99,278.99,open
+INV-1044,Maple Street Florist,2026-03-07,150.00,150.00,open
+INV-1045,Lumen Art Studio,2026-03-05,921.00,921.00,open
+INV-1046,Oakridge Plumbing,2026-03-07,937.50,937.50,open
+INV-1047,Northwind Bakery,2026-03-20,739.00,739.00,open
+INV-1048,Lumen Art Studio,2026-03-20,345.99,345.99,open
+INV-1049,Lumen Art Studio,2026-03-12,243.25,243.25,open
